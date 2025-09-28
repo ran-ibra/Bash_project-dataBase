@@ -8,7 +8,17 @@ DBS_DIR="$BASE_DIR/dbs"
 CURRENT_DB=""
 
 mkdir -p "$DBS_DIR"
+source "$BASE_DIR/helpers.sh"
 source "$BASE_DIR/db_funcs.sh"
+
+
+source "$BASE_DIR/setting.sh"
+source "$BASE_DIR/table_ops.sh"
+source "$BASE_DIR/row_insert.sh"
+source "$BASE_DIR/row_select.sh"
+source "$BASE_DIR/row_mutate.sh"
+source "$BASE_DIR/table_menu.sh" s
+
 
 
 main_menu(){

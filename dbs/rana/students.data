@@ -1,0 +1,4 @@
+#COLS name|age
+#TYPES string|int
+#PK empty
+name|age

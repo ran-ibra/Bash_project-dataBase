@@ -39,6 +39,7 @@ db_use(){
   db_exists "$name" || { echo "✗ Not found"; return; }
   CURRENT_DB="$name"
   echo "✓ Connected to '$CURRENT_DB'"
+  db_menu 
 }
 
 db_drop(){
